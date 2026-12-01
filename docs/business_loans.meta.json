@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T22:07:01.496Z",
+  "generatedAt": "2026-12-01T05:39:52.755Z",
   "categories": [
     "BUSINESS_LOANS",
     "OVERDRAFTS"
@@ -12,22 +12,22 @@
   "holdersChecked": 198,
   "holdersWithProducts": 62,
   "skippedNoPublishedRate": 117,
-  "durationSec": 107,
+  "durationSec": 111,
   "errors": [
     "Arcline by RACV: HTTP 404",
-    "RAA Energy: HTTP 404",
     "Cooperative Power: HTTP 404",
+    "RAA Energy: HTTP 404",
     "Aurora Energy: HTTP 404",
     "Thriday: fetch failed",
-    "EnergyAustralia: HTTP 404",
     "Origin Energy: HTTP 404",
+    "EnergyAustralia: HTTP 404",
     "AGL: HTTP 404",
     "ENGIE: HTTP 404",
     "Alinta Energy: HTTP 404",
     "Sumo Power (legacy): HTTP 404",
     "Police Bank: HTTP 422",
-    "Kogan Energy: HTTP 404",
     "Border Bank: HTTP 422",
+    "Kogan Energy: HTTP 404",
     "Powershop: HTTP 404",
     "ActewAGL: HTTP 404",
     "Diamond Energy: HTTP 404",
