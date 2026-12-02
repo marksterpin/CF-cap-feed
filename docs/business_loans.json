@@ -994,7 +994,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "166",
-    "lastUpdated": "2026-12-01T04:00:41.3112527Z"
+    "lastUpdated": "2026-12-02T12:00:40.4074482Z"
   },
   {
     "lender": "bcu",
@@ -1022,7 +1022,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "168",
-    "lastUpdated": "2026-12-01T04:00:41.3112527Z"
+    "lastUpdated": "2026-12-02T12:00:40.4074482Z"
   },
   {
     "lender": "Beyond Bank Australia",
@@ -1080,7 +1080,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "45",
-    "lastUpdated": "2026-12-01T04:00:32.6814520Z"
+    "lastUpdated": "2026-12-02T12:00:31.5136546Z"
   },
   {
     "lender": "Beyond Bank Australia",
@@ -1424,7 +1424,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "23",
-    "lastUpdated": "2026-12-01T04:00:17.8339326Z"
+    "lastUpdated": "2026-12-02T12:00:17.3179275Z"
   },
   {
     "lender": "Broken Hill Bank",
@@ -2251,7 +2251,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "d7c55e295f504692a54360f0d2092c23",
-    "lastUpdated": "2026-12-01T14:01:14.000Z"
+    "lastUpdated": "2026-12-02T23:01:06.000Z"
   },
   {
     "lender": "CommBank",
@@ -2280,7 +2280,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "5af96243b945460cb98a373de7688008",
-    "lastUpdated": "2026-12-01T02:15:32.000Z"
+    "lastUpdated": "2026-12-02T02:15:37.000Z"
   },
   {
     "lender": "CommBank",
@@ -2309,7 +2309,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "a443a21d7a7a4a339e850a3c1ead0c12",
-    "lastUpdated": "2026-12-01T02:15:32.000Z"
+    "lastUpdated": "2026-12-02T02:15:37.000Z"
   },
   {
     "lender": "CommBank",
@@ -2393,7 +2393,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "38bca0f2a8c54e828ca954325c0aea17",
-    "lastUpdated": "2026-12-01T11:00:33.000Z"
+    "lastUpdated": "2026-12-02T11:00:34.000Z"
   },
   {
     "lender": "Community First Credit Union",
@@ -5146,7 +5146,7 @@
     "lender": "Lending and bank accounts, both associated with BSB number 939 200",
     "product": "AMP Essential Home Loan",
     "type": "unsecured_term",
-    "rate": 6.49,
+    "rate": 6.41,
     "feeFlat": 0,
     "feePct": 0,
     "feeMo": 0,
@@ -5169,13 +5169,13 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "AMP_ESSENTIAL_HL",
-    "lastUpdated": "2026-11-06T00:00:00.000Z"
+    "lastUpdated": "2026-12-01T00:00:00.000Z"
   },
   {
     "lender": "Lending and bank accounts, both associated with BSB number 939 200",
     "product": "AMP Essential Home Loan",
     "type": "overdraft",
-    "rate": 6.49,
+    "rate": 6.41,
     "feeFlat": 0,
     "feePct": 0,
     "feeMo": 0,
@@ -5197,7 +5197,35 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "AMP_ESSENTIAL_HL",
-    "lastUpdated": "2026-11-06T00:00:00.000Z"
+    "lastUpdated": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "lender": "Lending and bank accounts, both associated with BSB number 939 200",
+    "product": "Professional Package",
+    "type": "line_of_credit",
+    "rate": 6.58,
+    "feeFlat": 0,
+    "feePct": 0,
+    "feeMo": 0,
+    "min": 100000,
+    "max": 5000000,
+    "maxTerm": 120,
+    "sec": [
+      "residential",
+      "commercial",
+      "business_assets"
+    ],
+    "trade": 0,
+    "turn": 0,
+    "fund": 7,
+    "io": true,
+    "feat": [
+      "CDR-sourced product data"
+    ],
+    "source": "CDR",
+    "category": "BUSINESS_LOANS",
+    "productId": "AMP_PROFESSIONAL_PACKAGE_HL",
+    "lastUpdated": "2026-12-01T00:00:00.000Z"
   },
   {
     "lender": "Lending and bank accounts, both associated with BSB number 939 200",
@@ -5229,37 +5257,9 @@
   },
   {
     "lender": "Lending and bank accounts, both associated with BSB number 939 200",
-    "product": "Professional Package",
-    "type": "line_of_credit",
-    "rate": 6.78,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 100000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "AMP_PROFESSIONAL_PACKAGE_HL",
-    "lastUpdated": "2026-11-06T00:00:00.000Z"
-  },
-  {
-    "lender": "Lending and bank accounts, both associated with BSB number 939 200",
     "product": "Equity Flex",
     "type": "unsecured_term",
-    "rate": 6.89,
+    "rate": 6.84,
     "feeFlat": 0,
     "feePct": 0,
     "feeMo": 0,
@@ -5282,13 +5282,13 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "AMP_EQUITY_FLEX_HL",
-    "lastUpdated": "2026-11-06T00:00:00.000Z"
+    "lastUpdated": "2026-12-01T00:00:00.000Z"
   },
   {
     "lender": "Lending and bank accounts, both associated with BSB number 939 200",
     "product": "Equity Flex",
     "type": "overdraft",
-    "rate": 6.89,
+    "rate": 6.84,
     "feeFlat": 0,
     "feePct": 0,
     "feeMo": 0,
@@ -5310,13 +5310,13 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "AMP_EQUITY_FLEX_HL",
-    "lastUpdated": "2026-11-06T00:00:00.000Z"
+    "lastUpdated": "2026-12-01T00:00:00.000Z"
   },
   {
     "lender": "Lending and bank accounts, both associated with BSB number 939 200",
     "product": "AMP Superedge Loan",
     "type": "unsecured_term",
-    "rate": 7.39,
+    "rate": 7.29,
     "feeFlat": 0,
     "feePct": 0,
     "feeMo": 0,
@@ -5339,13 +5339,13 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "AMP_SMSF_HL",
-    "lastUpdated": "2026-11-06T00:00:00.000Z"
+    "lastUpdated": "2026-12-01T00:00:00.000Z"
   },
   {
     "lender": "Lending and bank accounts, both associated with BSB number 939 200",
     "product": "AMP Superedge Loan",
     "type": "overdraft",
-    "rate": 7.39,
+    "rate": 7.29,
     "feeFlat": 0,
     "feePct": 0,
     "feeMo": 0,
@@ -5367,7 +5367,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "AMP_SMSF_HL",
-    "lastUpdated": "2026-11-06T00:00:00.000Z"
+    "lastUpdated": "2026-12-01T00:00:00.000Z"
   },
   {
     "lender": "Lending and bank accounts, both associated with BSB number 939 200",
@@ -5395,7 +5395,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "AMP_LAND_HL",
-    "lastUpdated": "2026-11-06T00:00:00.000Z"
+    "lastUpdated": "2026-12-01T00:00:00.000Z"
   },
   {
     "lender": "Lending and bank accounts, both associated with BSB number 939 200",
@@ -5423,7 +5423,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "AMP_LAND_HL",
-    "lastUpdated": "2026-11-06T00:00:00.000Z"
+    "lastUpdated": "2026-12-01T00:00:00.000Z"
   },
   {
     "lender": "Liberty Financial",
@@ -5769,7 +5769,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "ef0c8b23-e9ae-49af-9c0f-e31b4a27f542",
-    "lastUpdated": "2026-11-13T13:59:59Z"
+    "lastUpdated": "2026-12-01T13:59:59Z"
   },
   {
     "lender": "NATIONAL AUSTRALIA BANK",
@@ -5858,35 +5858,6 @@
   },
   {
     "lender": "Newcastle Permanent",
-    "product": "Business Loan Fixed Rate Principal and Interest",
-    "type": "unsecured_term",
-    "rate": 6.7,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "BL_busfixedPI",
-    "lastUpdated": "2026-11-13T00:00:00+11:00"
-  },
-  {
-    "lender": "Newcastle Permanent",
     "product": "Business Loan Fixed Rate Interest Only",
     "type": "unsecured_term",
     "rate": 6.7,
@@ -5912,6 +5883,35 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "BL_busfixedIO",
+    "lastUpdated": "2026-11-13T00:00:00+11:00"
+  },
+  {
+    "lender": "Newcastle Permanent",
+    "product": "Business Loan Fixed Rate Principal and Interest",
+    "type": "unsecured_term",
+    "rate": 6.7,
+    "feeFlat": 0,
+    "feePct": 0,
+    "feeMo": 0,
+    "min": 5000,
+    "max": 5000000,
+    "maxTerm": 360,
+    "sec": [
+      "none",
+      "residential",
+      "commercial",
+      "business_assets"
+    ],
+    "trade": 0,
+    "turn": 0,
+    "fund": 7,
+    "io": false,
+    "feat": [
+      "CDR-sourced product data"
+    ],
+    "source": "CDR",
+    "category": "BUSINESS_LOANS",
+    "productId": "BL_busfixedPI",
     "lastUpdated": "2026-11-13T00:00:00+11:00"
   },
   {
@@ -6110,7 +6110,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "158",
-    "lastUpdated": "2026-12-01T04:00:25.4199195Z"
+    "lastUpdated": "2026-12-02T12:00:24.0810919Z"
   },
   {
     "lender": "POLICE CREDIT UNION LIMITED",
@@ -6731,7 +6731,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "79",
-    "lastUpdated": "2026-12-01T04:00:24.2434832Z"
+    "lastUpdated": "2026-12-02T12:00:26.3164861Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6760,7 +6760,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "80",
-    "lastUpdated": "2026-12-01T04:00:24.2434832Z"
+    "lastUpdated": "2026-12-02T12:00:26.3164861Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6789,7 +6789,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "77",
-    "lastUpdated": "2026-12-01T04:00:24.2434832Z"
+    "lastUpdated": "2026-12-02T12:00:26.3164861Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6818,7 +6818,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "78",
-    "lastUpdated": "2026-12-01T04:00:24.2434832Z"
+    "lastUpdated": "2026-12-02T12:00:26.3164861Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6846,7 +6846,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "44",
-    "lastUpdated": "2026-12-01T04:00:24.2434832Z"
+    "lastUpdated": "2026-12-02T12:00:26.3164861Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6875,7 +6875,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "47",
-    "lastUpdated": "2026-12-01T04:00:24.2434832Z"
+    "lastUpdated": "2026-12-02T12:00:26.3164861Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6903,7 +6903,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "48",
-    "lastUpdated": "2026-12-01T04:00:24.2434832Z"
+    "lastUpdated": "2026-12-02T12:00:26.3164861Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6931,7 +6931,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "45",
-    "lastUpdated": "2026-12-01T04:00:24.2434832Z"
+    "lastUpdated": "2026-12-02T12:00:26.3164861Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6959,7 +6959,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "36",
-    "lastUpdated": "2026-12-01T04:00:24.2434832Z"
+    "lastUpdated": "2026-12-02T12:00:26.3164861Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6987,7 +6987,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "35",
-    "lastUpdated": "2026-12-01T04:00:24.2434832Z"
+    "lastUpdated": "2026-12-02T12:00:26.3164861Z"
   },
   {
     "lender": "Sandhurst Trustees Limited",
@@ -7273,7 +7273,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "64",
-    "lastUpdated": "2026-12-01T04:00:40.6867788Z"
+    "lastUpdated": "2026-12-02T12:00:40.8355886Z"
   },
   {
     "lender": "Summerland Bank",
@@ -7301,7 +7301,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "63",
-    "lastUpdated": "2026-12-01T04:00:40.6867788Z"
+    "lastUpdated": "2026-12-02T12:00:40.8355886Z"
   },
   {
     "lender": "Summerland Bank",
@@ -7329,7 +7329,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "84",
-    "lastUpdated": "2026-12-01T04:00:40.6867788Z"
+    "lastUpdated": "2026-12-02T12:00:40.8355886Z"
   },
   {
     "lender": "THE CAPRICORNIAN",
