@@ -994,7 +994,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "166",
-    "lastUpdated": "2026-12-11T06:00:39.9820647Z"
+    "lastUpdated": "2026-12-12T06:00:40.5925527Z"
   },
   {
     "lender": "bcu",
@@ -1022,7 +1022,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "168",
-    "lastUpdated": "2026-12-11T06:00:39.9820647Z"
+    "lastUpdated": "2026-12-12T06:00:40.5925527Z"
   },
   {
     "lender": "Beyond Bank Australia",
@@ -1080,7 +1080,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "45",
-    "lastUpdated": "2026-12-11T06:00:30.2366576Z"
+    "lastUpdated": "2026-12-12T06:00:30.6607209Z"
   },
   {
     "lender": "Beyond Bank Australia",
@@ -1424,7 +1424,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "23",
-    "lastUpdated": "2026-12-11T06:00:17.6629036Z"
+    "lastUpdated": "2026-12-12T06:00:18.0757189Z"
   },
   {
     "lender": "Broken Hill Bank",
@@ -1566,207 +1566,6 @@
     "category": "OVERDRAFTS",
     "productId": "S30",
     "lastUpdated": "2021-04-01T15:34:30.000+10:00"
-  },
-  {
-    "lender": "CENTRAL WEST CREDIT UNION LTD",
-    "product": "Business Car Loan - New Vehicle",
-    "type": "unsecured_term",
-    "rate": 7.4,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "Business_Car_Loan_-_New_Vehicle",
-    "lastUpdated": "2026-04-14T16:44:47.000+10:00"
-  },
-  {
-    "lender": "CENTRAL WEST CREDIT UNION LTD",
-    "product": "Business Car Loan - Used Vehicle 1 to 7 years old",
-    "type": "unsecured_term",
-    "rate": 7.7,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "Classic_Car_loan_-_Used_vehicles_no_more_than_7_years_old",
-    "lastUpdated": "2026-05-27T16:01:22.000+10:00"
-  },
-  {
-    "lender": "CENTRAL WEST CREDIT UNION LTD",
-    "product": "S18 Smart Plus (secured by mortgage over residential property)",
-    "type": "overdraft",
-    "rate": 7.7,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "S18_Smart_Plus",
-    "lastUpdated": "2026-11-01T08:39:31.000+11:00"
-  },
-  {
-    "lender": "CENTRAL WEST CREDIT UNION LTD",
-    "product": "Investment Property Loan (non residential)",
-    "type": "unsecured_term",
-    "rate": 8.1,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "Investment_Property_(Non_Residential)",
-    "lastUpdated": "2026-11-27T08:51:02.000+11:00"
-  },
-  {
-    "lender": "CENTRAL WEST CREDIT UNION LTD",
-    "product": "Business Mortgage Loan",
-    "type": "unsecured_term",
-    "rate": 8.3,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "Mortgage_Loan_Business",
-    "lastUpdated": "2026-11-27T08:52:30.000+11:00"
-  },
-  {
-    "lender": "CENTRAL WEST CREDIT UNION LTD",
-    "product": "Business Loan",
-    "type": "unsecured_term",
-    "rate": 11.7,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "L95_Personal_loan_business",
-    "lastUpdated": "2026-04-14T09:14:16.000+10:00"
-  },
-  {
-    "lender": "CENTRAL WEST CREDIT UNION LTD",
-    "product": "Visa Access Account",
-    "type": "overdraft",
-    "rate": 12.5,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 500,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "Visa_Access",
-    "lastUpdated": "2026-05-31T09:17:53.000+10:00"
   },
   {
     "lender": "Coastline Bank",
@@ -2222,7 +2021,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "d7c55e295f504692a54360f0d2092c23",
-    "lastUpdated": "2026-12-11T11:01:07.000Z"
+    "lastUpdated": "2026-12-12T08:01:04.000Z"
   },
   {
     "lender": "CommBank",
@@ -2251,7 +2050,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "5af96243b945460cb98a373de7688008",
-    "lastUpdated": "2026-12-11T02:15:35.000Z"
+    "lastUpdated": "2026-12-12T02:15:31.000Z"
   },
   {
     "lender": "CommBank",
@@ -2280,7 +2079,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "a443a21d7a7a4a339e850a3c1ead0c12",
-    "lastUpdated": "2026-12-11T02:15:35.000Z"
+    "lastUpdated": "2026-12-12T02:15:31.000Z"
   },
   {
     "lender": "CommBank",
@@ -2364,7 +2163,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "38bca0f2a8c54e828ca954325c0aea17",
-    "lastUpdated": "2026-12-11T12:00:30.000Z"
+    "lastUpdated": "2026-12-12T03:00:27.000Z"
   },
   {
     "lender": "Community First Credit Union",
@@ -4054,7 +3853,7 @@
     "feePct": 0,
     "feeMo": 0,
     "min": 1,
-    "max": 3,
+    "max": 50000,
     "maxTerm": 360,
     "sec": [
       "none",
@@ -6081,7 +5880,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "158",
-    "lastUpdated": "2026-12-11T06:00:22.8755389Z"
+    "lastUpdated": "2026-12-12T06:00:22.2621666Z"
   },
   {
     "lender": "POLICE CREDIT UNION LIMITED",
@@ -6592,90 +6391,6 @@
     "lastUpdated": "2025-11-21T15:10:52.000+10:30"
   },
   {
-    "lender": "QBANK",
-    "product": "Classic Plus Overdraft  $250,000.00 and Above",
-    "type": "overdraft",
-    "rate": 8.79,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 250000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "S28_CLASSIC_PLUS_OD_GT$250",
-    "lastUpdated": "2026-12-01T06:15:31.000+10:00"
-  },
-  {
-    "lender": "QBANK",
-    "product": "Classic Plus Overdraft Less Than $250,000.00",
-    "type": "overdraft",
-    "rate": 8.94,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 100000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "S29_CLASSIC_PLUS_OD_LT$250",
-    "lastUpdated": "2026-12-01T06:15:54.000+10:00"
-  },
-  {
-    "lender": "QBANK",
-    "product": "Mortgage Secured Overdraft",
-    "type": "overdraft",
-    "rate": 9.39,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 30000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "S40_STND_MTGE_SEC_ODRAFT",
-    "lastUpdated": "2026-12-01T06:16:27.000+10:00"
-  },
-  {
     "lender": "Queensland Country Bank",
     "product": "Specialised Fixed",
     "type": "unsecured_term",
@@ -6702,7 +6417,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "79",
-    "lastUpdated": "2026-12-11T06:00:25.5448624Z"
+    "lastUpdated": "2026-12-12T06:00:25.6719665Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6731,7 +6446,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "80",
-    "lastUpdated": "2026-12-11T06:00:25.5448624Z"
+    "lastUpdated": "2026-12-12T06:00:25.6719665Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6760,7 +6475,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "77",
-    "lastUpdated": "2026-12-11T06:00:25.5448624Z"
+    "lastUpdated": "2026-12-12T06:00:25.6719665Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6789,7 +6504,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "78",
-    "lastUpdated": "2026-12-11T06:00:25.5448624Z"
+    "lastUpdated": "2026-12-12T06:00:25.6719665Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6817,7 +6532,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "44",
-    "lastUpdated": "2026-12-11T06:00:25.5448624Z"
+    "lastUpdated": "2026-12-12T06:00:25.6719665Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6846,7 +6561,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "47",
-    "lastUpdated": "2026-12-11T06:00:25.5448624Z"
+    "lastUpdated": "2026-12-12T06:00:25.6719665Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6874,7 +6589,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "48",
-    "lastUpdated": "2026-12-11T06:00:25.5448624Z"
+    "lastUpdated": "2026-12-12T06:00:25.6719665Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6902,7 +6617,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "45",
-    "lastUpdated": "2026-12-11T06:00:25.5448624Z"
+    "lastUpdated": "2026-12-12T06:00:25.6719665Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6930,7 +6645,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "36",
-    "lastUpdated": "2026-12-11T06:00:25.5448624Z"
+    "lastUpdated": "2026-12-12T06:00:25.6719665Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6958,7 +6673,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "35",
-    "lastUpdated": "2026-12-11T06:00:25.5448624Z"
+    "lastUpdated": "2026-12-12T06:00:25.6719665Z"
   },
   {
     "lender": "Sandhurst Trustees Limited",
@@ -7244,7 +6959,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "64",
-    "lastUpdated": "2026-12-11T06:00:44.8676963Z"
+    "lastUpdated": "2026-12-12T06:00:40.8737194Z"
   },
   {
     "lender": "Summerland Bank",
@@ -7272,7 +6987,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "63",
-    "lastUpdated": "2026-12-11T06:00:44.8676963Z"
+    "lastUpdated": "2026-12-12T06:00:40.8737194Z"
   },
   {
     "lender": "Summerland Bank",
@@ -7300,7 +7015,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "84",
-    "lastUpdated": "2026-12-11T06:00:44.8676963Z"
+    "lastUpdated": "2026-12-12T06:00:40.8737194Z"
   },
   {
     "lender": "THE CAPRICORNIAN",
