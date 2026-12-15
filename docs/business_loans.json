@@ -994,7 +994,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "166",
-    "lastUpdated": "2026-12-14T04:00:40.8588022Z"
+    "lastUpdated": "2026-12-15T10:00:41.2607046Z"
   },
   {
     "lender": "bcu",
@@ -1022,7 +1022,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "168",
-    "lastUpdated": "2026-12-14T04:00:40.8588022Z"
+    "lastUpdated": "2026-12-15T10:00:41.2607046Z"
   },
   {
     "lender": "Beyond Bank Australia",
@@ -1080,7 +1080,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "45",
-    "lastUpdated": "2026-12-14T04:00:30.5624657Z"
+    "lastUpdated": "2026-12-15T10:00:30.7997119Z"
   },
   {
     "lender": "Beyond Bank Australia",
@@ -1424,7 +1424,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "23",
-    "lastUpdated": "2026-12-14T04:00:20.1011972Z"
+    "lastUpdated": "2026-12-15T10:00:19.3026204Z"
   },
   {
     "lender": "Broken Hill Bank",
@@ -2021,7 +2021,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "d7c55e295f504692a54360f0d2092c23",
-    "lastUpdated": "2026-12-14T12:01:04.000Z"
+    "lastUpdated": "2026-12-15T22:01:09.000Z"
   },
   {
     "lender": "CommBank",
@@ -2050,7 +2050,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "5af96243b945460cb98a373de7688008",
-    "lastUpdated": "2026-12-14T02:15:31.000Z"
+    "lastUpdated": "2026-12-15T02:15:31.000Z"
   },
   {
     "lender": "CommBank",
@@ -2079,7 +2079,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "a443a21d7a7a4a339e850a3c1ead0c12",
-    "lastUpdated": "2026-12-14T02:15:31.000Z"
+    "lastUpdated": "2026-12-15T02:15:31.000Z"
   },
   {
     "lender": "CommBank",
@@ -2163,7 +2163,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "38bca0f2a8c54e828ca954325c0aea17",
-    "lastUpdated": "2026-12-14T11:00:29.000Z"
+    "lastUpdated": "2026-12-15T18:00:26.000Z"
   },
   {
     "lender": "Community First Credit Union",
@@ -3824,7 +3824,7 @@
     "feePct": 0,
     "feeMo": 0,
     "min": 10000,
-    "max": 250000,
+    "max": 7,
     "maxTerm": 360,
     "sec": [
       "none",
@@ -4741,7 +4741,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "BL-3-1",
-    "lastUpdated": "2026-11-24T00:00:00+11:00"
+    "lastUpdated": "2026-12-15T20:00:00+11:00"
   },
   {
     "lender": "IMB Bank",
@@ -4769,7 +4769,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "OD-25-1",
-    "lastUpdated": "2026-11-24T00:00:00+11:00"
+    "lastUpdated": "2026-12-15T20:00:00+11:00"
   },
   {
     "lender": "IMB Bank",
@@ -4797,7 +4797,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "OD-50-1",
-    "lastUpdated": "2026-11-24T00:00:00+11:00"
+    "lastUpdated": "2026-12-15T20:00:00+11:00"
   },
   {
     "lender": "IMB Bank",
@@ -4825,7 +4825,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "OD-25-2",
-    "lastUpdated": "2026-11-24T00:00:00+11:00"
+    "lastUpdated": "2026-12-15T20:00:00+11:00"
   },
   {
     "lender": "IMB Bank",
@@ -4853,7 +4853,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "OD-2-1",
-    "lastUpdated": "2026-09-22T00:00:00+10:00"
+    "lastUpdated": "2026-12-15T20:00:00+11:00"
   },
   {
     "lender": "Judo Bank",
@@ -5880,7 +5880,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "158",
-    "lastUpdated": "2026-12-14T04:00:23.7677485Z"
+    "lastUpdated": "2026-12-15T10:00:23.1392475Z"
   },
   {
     "lender": "POLICE CREDIT UNION LIMITED",
@@ -6417,7 +6417,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "79",
-    "lastUpdated": "2026-12-14T04:00:24.8066366Z"
+    "lastUpdated": "2026-12-15T10:00:24.4832583Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6446,7 +6446,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "80",
-    "lastUpdated": "2026-12-14T04:00:24.8066366Z"
+    "lastUpdated": "2026-12-15T10:00:24.4832583Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6475,7 +6475,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "77",
-    "lastUpdated": "2026-12-14T04:00:24.8066366Z"
+    "lastUpdated": "2026-12-15T10:00:24.4832583Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6504,7 +6504,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "78",
-    "lastUpdated": "2026-12-14T04:00:24.8066366Z"
+    "lastUpdated": "2026-12-15T10:00:24.4832583Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6532,7 +6532,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "44",
-    "lastUpdated": "2026-12-14T04:00:24.8066366Z"
+    "lastUpdated": "2026-12-15T10:00:24.4832583Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6561,7 +6561,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "47",
-    "lastUpdated": "2026-12-14T04:00:24.8066366Z"
+    "lastUpdated": "2026-12-15T10:00:24.4832583Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6589,7 +6589,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "48",
-    "lastUpdated": "2026-12-14T04:00:24.8066366Z"
+    "lastUpdated": "2026-12-15T10:00:24.4832583Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6617,7 +6617,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "45",
-    "lastUpdated": "2026-12-14T04:00:24.8066366Z"
+    "lastUpdated": "2026-12-15T10:00:24.4832583Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6645,7 +6645,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "36",
-    "lastUpdated": "2026-12-14T04:00:24.8066366Z"
+    "lastUpdated": "2026-12-15T10:00:24.4832583Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6673,7 +6673,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "35",
-    "lastUpdated": "2026-12-14T04:00:24.8066366Z"
+    "lastUpdated": "2026-12-15T10:00:24.4832583Z"
   },
   {
     "lender": "Sandhurst Trustees Limited",
@@ -6959,7 +6959,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "64",
-    "lastUpdated": "2026-12-14T04:00:40.8479085Z"
+    "lastUpdated": "2026-12-15T10:00:41.0094016Z"
   },
   {
     "lender": "Summerland Bank",
@@ -6987,7 +6987,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "63",
-    "lastUpdated": "2026-12-14T04:00:40.8479085Z"
+    "lastUpdated": "2026-12-15T10:00:41.0094016Z"
   },
   {
     "lender": "Summerland Bank",
@@ -7015,7 +7015,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "84",
-    "lastUpdated": "2026-12-14T04:00:40.8479085Z"
+    "lastUpdated": "2026-12-15T10:00:41.0094016Z"
   },
   {
     "lender": "THE CAPRICORNIAN",
@@ -7100,7 +7100,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "Business_Mortgage_Loan",
-    "lastUpdated": "2026-11-18T07:58:20.000+11:00"
+    "lastUpdated": "2026-12-15T14:57:11.000+11:00"
   },
   {
     "lender": "The Mutual Bank",
@@ -7128,7 +7128,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "Commercial_Loan",
-    "lastUpdated": "2026-11-18T08:02:26.000+11:00"
+    "lastUpdated": "2026-12-15T15:01:51.000+11:00"
   },
   {
     "lender": "WARWICK CREDIT UNION",

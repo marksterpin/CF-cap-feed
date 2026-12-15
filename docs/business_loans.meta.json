@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:32:02.576Z",
+  "generatedAt": "2026-12-15T11:57:17.143Z",
   "categories": [
     "BUSINESS_LOANS",
     "OVERDRAFTS"
@@ -12,11 +12,11 @@
   "holdersChecked": 198,
   "holdersWithProducts": 59,
   "skippedNoPublishedRate": 104,
-  "durationSec": 81,
+  "durationSec": 105,
   "errors": [
-    "Cooperative Power: HTTP 404",
-    "RAA Energy: HTTP 404",
     "Arcline by RACV: HTTP 404",
+    "RAA Energy: HTTP 404",
+    "Cooperative Power: HTTP 404",
     "Aurora Energy: HTTP 404",
     "Thriday: fetch failed",
     "Origin Energy: HTTP 404",
@@ -25,12 +25,12 @@
     "ENGIE: HTTP 404",
     "Alinta Energy: HTTP 404",
     "Sumo Power (legacy): HTTP 404",
+    "Police Bank: HTTP 422",
     "Kogan Energy: HTTP 404",
-    "Border Bank: HTTP 422",
     "Powershop: HTTP 404",
     "ActewAGL: HTTP 404",
     "Diamond Energy: HTTP 404",
-    "Police Bank: HTTP 422",
+    "Border Bank: HTTP 422",
     "Central Murray Bank: HTTP 404",
     "Qudos Bank: HTTP 422",
     "Aussie Home Loans: HTTP 404",
@@ -38,6 +38,6 @@
     "People First and Heritage Bank: HTTP 500",
     "QBANK: HTTP 502",
     "Central West CUL: HTTP 502",
-    "Next Business Energy: HTTP 404"
+    "COVAU PTY LIMITED: HTTP 404"
   ]
 }
