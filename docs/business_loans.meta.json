@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-18T19:38:44.851Z",
+  "generatedAt": "2026-12-19T19:03:55.157Z",
   "categories": [
     "BUSINESS_LOANS",
     "OVERDRAFTS"
   ],
-  "products": 269,
+  "products": 264,
   "byCategory": {
-    "BUSINESS_LOANS": 221,
-    "OVERDRAFTS": 83
+    "BUSINESS_LOANS": 218,
+    "OVERDRAFTS": 81
   },
   "holdersChecked": 198,
-  "holdersWithProducts": 62,
-  "skippedNoPublishedRate": 113,
-  "durationSec": 110,
+  "holdersWithProducts": 61,
+  "skippedNoPublishedRate": 117,
+  "durationSec": 92,
   "errors": [
-    "Arcline by RACV: HTTP 404",
     "Cooperative Power: HTTP 404",
+    "Arcline by RACV: HTTP 404",
     "RAA Energy: HTTP 404",
     "Aurora Energy: HTTP 404",
     "Thriday: fetch failed",
     "Origin Energy: HTTP 404",
     "EnergyAustralia: HTTP 404",
     "AGL: HTTP 404",
-    "Alinta Energy: HTTP 404",
     "ENGIE: HTTP 404",
+    "Alinta Energy: HTTP 404",
     "Sumo Power (legacy): HTTP 404",
     "Police Bank: HTTP 422",
     "Border Bank: HTTP 422",
-    "Kogan Energy: HTTP 404",
     "Powershop: HTTP 404",
+    "Kogan Energy: HTTP 404",
     "ActewAGL: HTTP 404",
     "Diamond Energy: HTTP 404",
     "Qudos Bank: HTTP 422",
     "Aussie Home Loans: HTTP 404",
     "ORANGE CREDIT UNION LTD: HTTP 404",
     "People First and Heritage Bank: HTTP 500",
+    "Central West CUL: HTTP 502",
     "COVAU PTY LIMITED: HTTP 404",
     "Next Business Energy: HTTP 404",
-    "1st Energy: HTTP 404",
-    "OVO Energy: HTTP 404"
+    "1st Energy: HTTP 404"
   ]
 }
