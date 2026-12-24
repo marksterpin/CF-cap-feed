@@ -770,64 +770,6 @@
     "lastUpdated": "2026-11-17T01:03:04Z"
   },
   {
-    "lender": "Bank of us",
-    "product": "Small, Small Bus Loan",
-    "type": "unsecured_term",
-    "rate": 6.99,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 100000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "SmallBusiness",
-    "lastUpdated": "2026-04-13T22:20:02.000+10:00"
-  },
-  {
-    "lender": "Bank of us",
-    "product": "Business Loan",
-    "type": "unsecured_term",
-    "rate": 7.44,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 20000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "BusinessResiSecured",
-    "lastUpdated": "2026-11-19T09:19:20.000+11:00"
-  },
-  {
     "lender": "BankSA",
     "product": "Variable Rate Small Business Loan",
     "type": "unsecured_term",
@@ -994,7 +936,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "166",
-    "lastUpdated": "2026-12-23T20:00:41.5346439Z"
+    "lastUpdated": "2026-12-24T20:00:39.9111601Z"
   },
   {
     "lender": "bcu",
@@ -1022,7 +964,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "168",
-    "lastUpdated": "2026-12-23T20:00:41.5346439Z"
+    "lastUpdated": "2026-12-24T20:00:39.9111601Z"
   },
   {
     "lender": "Beyond Bank Australia",
@@ -1080,7 +1022,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "45",
-    "lastUpdated": "2026-12-23T20:00:31.4985588Z"
+    "lastUpdated": "2026-12-24T20:00:31.0840744Z"
   },
   {
     "lender": "Beyond Bank Australia",
@@ -1424,7 +1366,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "23",
-    "lastUpdated": "2026-12-23T20:00:17.4103430Z"
+    "lastUpdated": "2026-12-24T20:00:18.5782125Z"
   },
   {
     "lender": "Broken Hill Bank",
@@ -1566,35 +1508,6 @@
     "category": "OVERDRAFTS",
     "productId": "S30",
     "lastUpdated": "2021-04-01T15:34:30.000+10:00"
-  },
-  {
-    "lender": "CENTRAL MURRAY CREDIT UNION LIMITED",
-    "product": "SMSF LOAN",
-    "type": "unsecured_term",
-    "rate": 5.1,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "L7_1_F_PI",
-    "lastUpdated": "2025-11-13T12:06:28.000+11:00"
   },
   {
     "lender": "Coastline Bank",
@@ -2050,7 +1963,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "d7c55e295f504692a54360f0d2092c23",
-    "lastUpdated": "2026-12-24T07:01:06.000Z"
+    "lastUpdated": "2026-12-25T07:01:05.000Z"
   },
   {
     "lender": "CommBank",
@@ -2079,7 +1992,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "5af96243b945460cb98a373de7688008",
-    "lastUpdated": "2026-12-24T02:15:36.000Z"
+    "lastUpdated": "2026-12-25T02:15:35.000Z"
   },
   {
     "lender": "CommBank",
@@ -2108,7 +2021,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "a443a21d7a7a4a339e850a3c1ead0c12",
-    "lastUpdated": "2026-12-24T02:15:36.000Z"
+    "lastUpdated": "2026-12-25T02:15:35.000Z"
   },
   {
     "lender": "CommBank",
@@ -2192,7 +2105,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "38bca0f2a8c54e828ca954325c0aea17",
-    "lastUpdated": "2026-12-24T02:15:45.000Z"
+    "lastUpdated": "2026-12-25T02:15:44.000Z"
   },
   {
     "lender": "Community First Credit Union",
@@ -3852,7 +3765,7 @@
     "feeFlat": 0,
     "feePct": 0,
     "feeMo": 0,
-    "min": 10000,
+    "min": 1,
     "max": 250000,
     "maxTerm": 360,
     "sec": [
@@ -3881,7 +3794,7 @@
     "feeFlat": 0,
     "feePct": 0,
     "feeMo": 0,
-    "min": 20000,
+    "min": 1,
     "max": 3,
     "maxTerm": 360,
     "sec": [
@@ -3901,847 +3814,6 @@
     "category": "BUSINESS_LOANS",
     "productId": "84e8f8b3-12df-4dde-abb2-1625418aef10",
     "lastUpdated": "2026-04-28T04:13:38.861544Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 3 Year secured by Residential Property",
-    "type": "secured_term",
-    "rate": 7.39,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3120",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 1 Year secured by Residential Property",
-    "type": "secured_term",
-    "rate": 7.44,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3100",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 2 Year secured by Residential Property",
-    "type": "secured_term",
-    "rate": 7.44,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3110",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 3 Year Interest Only secured by Residential Property",
-    "type": "secured_term",
-    "rate": 7.49,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3125",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 1 Year Interest Only secured by Residential Property",
-    "type": "secured_term",
-    "rate": 7.54,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3105",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 2 Year Interest Only secured by Residential Property",
-    "type": "secured_term",
-    "rate": 7.54,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3115",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 4 Year secured by Residential Property",
-    "type": "secured_term",
-    "rate": 7.54,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3130",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 5 Year secured by Residential Property",
-    "type": "secured_term",
-    "rate": 7.54,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3140",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 4 Year Interest Only secured by Residential Property",
-    "type": "secured_term",
-    "rate": 7.64,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3135",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 5 Year Interest Only secured by Residential Property",
-    "type": "secured_term",
-    "rate": 7.64,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3145",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 3 Year secured by Commercial Property",
-    "type": "secured_term",
-    "rate": 7.69,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3180",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 1 Year secured by Commercial Property",
-    "type": "secured_term",
-    "rate": 7.74,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3160",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 2 Year secured by Commercial Property",
-    "type": "secured_term",
-    "rate": 7.74,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3170",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 3 Year Interest Only secured by Commercial Property",
-    "type": "secured_term",
-    "rate": 7.79,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3185",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 1 Year Interest Only secured by Commercial Property",
-    "type": "secured_term",
-    "rate": 7.84,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3165",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 2 Year Interest Only secured by Commercial Property",
-    "type": "secured_term",
-    "rate": 7.84,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3175",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 4 Year secured by Commercial Property",
-    "type": "secured_term",
-    "rate": 7.84,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3190",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 5 Year secured by Commercial Property",
-    "type": "secured_term",
-    "rate": 7.84,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3200",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 4 Year Interest Only secured by Commercial Property",
-    "type": "secured_term",
-    "rate": 7.94,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3195",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Fixed 5 Year Interest Only secured by Commercial Property",
-    "type": "secured_term",
-    "rate": 7.94,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3205",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Variable Rate secured by Residential Property",
-    "type": "secured_term",
-    "rate": 9.45,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3090",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Variable Rate Interest Only secured by Residential Property",
-    "type": "secured_term",
-    "rate": 9.55,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3095",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Variable Rate secured by Commercial Property",
-    "type": "secured_term",
-    "rate": 10,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3150",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Term Loan - Variable Rate Interest Only secured by Commercial Property",
-    "type": "secured_term",
-    "rate": 10.1,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 1000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3155",
-    "lastUpdated": "2026-11-24T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Line of Credit - Secured by Residential Property",
-    "type": "line_of_credit",
-    "rate": 10.2,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 30000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3235",
-    "lastUpdated": "2026-11-12T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Line of Credit - Unsecured",
-    "type": "line_of_credit",
-    "rate": 10.2,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 30000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3240",
-    "lastUpdated": "2026-11-12T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Line of Credit - Secured by a Term Deposit",
-    "type": "line_of_credit",
-    "rate": 10.2,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 30000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3245",
-    "lastUpdated": "2026-11-12T13:00:00Z"
-  },
-  {
-    "lender": "Greater Bank",
-    "product": "Business Line of Credit - Secured by Commercial Property",
-    "type": "line_of_credit",
-    "rate": 10.75,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 30000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "3250",
-    "lastUpdated": "2026-11-12T13:00:00Z"
-  },
-  {
-    "lender": "HORIZON BANK",
-    "product": "Business Interest Only Variable",
-    "type": "unsecured_term",
-    "rate": 7.89,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "L19_L190001",
-    "lastUpdated": "2026-11-04T11:01:31.000+11:00"
-  },
-  {
-    "lender": "HORIZON BANK",
-    "product": "BUDGET OVERDRAFT",
-    "type": "overdraft",
-    "rate": 11,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "S9_S90001",
-    "lastUpdated": "2026-11-04T10:48:24.000+11:00"
   },
   {
     "lender": "IMB Bank",
@@ -5656,150 +4728,6 @@
     "lastUpdated": "2026-11-17T13:59:59Z"
   },
   {
-    "lender": "Newcastle Permanent",
-    "product": "Business Loan Fixed Rate Interest Only",
-    "type": "unsecured_term",
-    "rate": 6.7,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "BL_busfixedIO",
-    "lastUpdated": "2026-11-13T00:00:00+11:00"
-  },
-  {
-    "lender": "Newcastle Permanent",
-    "product": "Business Loan Fixed Rate Principal and Interest",
-    "type": "unsecured_term",
-    "rate": 6.7,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "BL_busfixedPI",
-    "lastUpdated": "2026-11-13T00:00:00+11:00"
-  },
-  {
-    "lender": "Newcastle Permanent",
-    "product": "Business Loan Variable Rate Principal and Interest",
-    "type": "unsecured_term",
-    "rate": 8.31,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "BL_busFDA",
-    "lastUpdated": "2026-11-13T00:00:00+11:00"
-  },
-  {
-    "lender": "Newcastle Permanent",
-    "product": "Business Loan Variable Rate Interest Only",
-    "type": "unsecured_term",
-    "rate": 8.76,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "BL_busFDAIO",
-    "lastUpdated": "2026-11-13T00:00:00+11:00"
-  },
-  {
-    "lender": "Newcastle Permanent",
-    "product": "Business Overdraft Facility",
-    "type": "line_of_credit",
-    "rate": 8.76,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "BL_busoverdraft",
-    "lastUpdated": "2026-11-13T00:00:00+11:00"
-  },
-  {
     "lender": "NORTHERN INLAND CREDIT UNION LTD.",
     "product": "Easy Access",
     "type": "overdraft",
@@ -5909,7 +4837,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "158",
-    "lastUpdated": "2026-12-23T20:00:24.5166196Z"
+    "lastUpdated": "2026-12-24T20:00:23.8564642Z"
   },
   {
     "lender": "POLICE CREDIT UNION LIMITED",
@@ -6446,7 +5374,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "79",
-    "lastUpdated": "2026-12-23T20:00:26.2974952Z"
+    "lastUpdated": "2026-12-24T20:00:25.7274768Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6475,7 +5403,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "80",
-    "lastUpdated": "2026-12-23T20:00:26.2974952Z"
+    "lastUpdated": "2026-12-24T20:00:25.7274768Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6504,7 +5432,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "77",
-    "lastUpdated": "2026-12-23T20:00:26.2974952Z"
+    "lastUpdated": "2026-12-24T20:00:25.7274768Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6533,7 +5461,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "78",
-    "lastUpdated": "2026-12-23T20:00:26.2974952Z"
+    "lastUpdated": "2026-12-24T20:00:25.7274768Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6561,7 +5489,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "44",
-    "lastUpdated": "2026-12-23T20:00:26.2974952Z"
+    "lastUpdated": "2026-12-24T20:00:25.7274768Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6590,7 +5518,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "47",
-    "lastUpdated": "2026-12-23T20:00:26.2974952Z"
+    "lastUpdated": "2026-12-24T20:00:25.7274768Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6618,7 +5546,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "48",
-    "lastUpdated": "2026-12-23T20:00:26.2974952Z"
+    "lastUpdated": "2026-12-24T20:00:25.7274768Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6646,7 +5574,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "45",
-    "lastUpdated": "2026-12-23T20:00:26.2974952Z"
+    "lastUpdated": "2026-12-24T20:00:25.7274768Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6674,7 +5602,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "36",
-    "lastUpdated": "2026-12-23T20:00:26.2974952Z"
+    "lastUpdated": "2026-12-24T20:00:25.7274768Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -6702,36 +5630,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "35",
-    "lastUpdated": "2026-12-23T20:00:26.2974952Z"
-  },
-  {
-    "lender": "Sandhurst Trustees Limited",
-    "product": "Commercial Loan",
-    "type": "unsecured_term",
-    "rate": 6.85,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 100000,
-    "max": 20000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "53140f6d-3747-450e-884b-7bede060f558",
-    "lastUpdated": "2026-03-16T04:56:20.384Z"
+    "lastUpdated": "2026-12-24T20:00:25.7274768Z"
   },
   {
     "lender": "SCCU",
@@ -6988,7 +5887,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "64",
-    "lastUpdated": "2026-12-23T20:00:41.4199652Z"
+    "lastUpdated": "2026-12-24T20:00:41.3127456Z"
   },
   {
     "lender": "Summerland Bank",
@@ -7016,7 +5915,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "63",
-    "lastUpdated": "2026-12-23T20:00:41.4199652Z"
+    "lastUpdated": "2026-12-24T20:00:41.3127456Z"
   },
   {
     "lender": "Summerland Bank",
@@ -7044,7 +5943,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "84",
-    "lastUpdated": "2026-12-23T20:00:41.4199652Z"
+    "lastUpdated": "2026-12-24T20:00:41.3127456Z"
   },
   {
     "lender": "THE CAPRICORNIAN",
@@ -7247,15 +6146,15 @@
   },
   {
     "lender": "Westpac",
-    "product": "Business Overdraft",
-    "type": "overdraft",
-    "rate": 8.61,
+    "product": "Secured Business Loan",
+    "type": "secured_term",
+    "rate": 8.41,
     "feeFlat": 0,
     "feePct": 0,
     "feeMo": 0,
-    "min": 5000,
+    "min": 10000,
     "max": 5000000,
-    "maxTerm": 120,
+    "maxTerm": 360,
     "sec": [
       "residential",
       "commercial",
@@ -7264,27 +6163,28 @@
     "trade": 0,
     "turn": 0,
     "fund": 7,
-    "io": true,
+    "io": false,
     "feat": [
       "CDR-sourced product data"
     ],
     "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "BusinessOverdraft",
-    "lastUpdated": "2026-11-13T02:47:07Z"
+    "category": "BUSINESS_LOANS",
+    "productId": "SecuredBusinessLoan",
+    "lastUpdated": "2026-11-13T02:47:06Z"
   },
   {
     "lender": "Westpac",
-    "product": "Unsecured Business Overdraft",
-    "type": "overdraft",
-    "rate": 14.21,
+    "product": "Unsecured Business Loan",
+    "type": "unsecured_term",
+    "rate": 13.98,
     "feeFlat": 0,
     "feePct": 0,
     "feeMo": 0,
     "min": 5000,
     "max": 250000,
-    "maxTerm": 120,
+    "maxTerm": 360,
     "sec": [
+      "none",
       "residential",
       "commercial",
       "business_assets"
@@ -7292,14 +6192,14 @@
     "trade": 0,
     "turn": 0,
     "fund": 7,
-    "io": true,
+    "io": false,
     "feat": [
       "CDR-sourced product data"
     ],
     "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "UnsecuredBusinessOverdraft",
-    "lastUpdated": "2026-11-13T02:47:07Z"
+    "category": "BUSINESS_LOANS",
+    "productId": "UnsecuredBusinessLoan",
+    "lastUpdated": "2026-12-03T05:40:00Z"
   },
   {
     "lender": "WOOLWORTHS TEAM BANK",
