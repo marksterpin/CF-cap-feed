@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-27T19:33:12.235Z",
+  "generatedAt": "2026-12-29T00:09:23.840Z",
   "categories": [
     "BUSINESS_LOANS",
     "OVERDRAFTS"
   ],
-  "products": 215,
+  "products": 220,
   "byCategory": {
-    "BUSINESS_LOANS": 176,
-    "OVERDRAFTS": 70
+    "BUSINESS_LOANS": 177,
+    "OVERDRAFTS": 74
   },
   "holdersChecked": 198,
-  "holdersWithProducts": 52,
-  "skippedNoPublishedRate": 85,
-  "durationSec": 88,
+  "holdersWithProducts": 53,
+  "skippedNoPublishedRate": 90,
+  "durationSec": 94,
   "errors": [
     "Cooperative Power: HTTP 403",
-    "Alex.Bank: HTTP 403",
-    "Arcline by RACV: HTTP 403",
     "RAA Energy: HTTP 403",
+    "Arcline by RACV: HTTP 403",
+    "Alex.Bank: HTTP 403",
     "Aurora Energy: HTTP 404",
     "Thriday: fetch failed",
     "Origin Energy: HTTP 404",
@@ -27,12 +27,12 @@
     "Alinta Energy: HTTP 404",
     "Sumo Power (legacy): HTTP 404",
     "Police Bank: HTTP 422",
-    "Border Bank: HTTP 422",
     "Kogan Energy: HTTP 404",
+    "Border Bank: HTTP 422",
     "Powershop: HTTP 404",
     "ActewAGL: HTTP 404",
-    "Diamond Energy: HTTP 404",
-    "Central Murray Bank: HTTP 404",
+    "Diamond Energy: fetch failed",
+    "Central Murray Bank: HTTP 530",
     "Greater Bank: This operation was aborted",
     "Qudos Bank: HTTP 422",
     "Bendigo Bank: fetch failed",
