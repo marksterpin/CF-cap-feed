@@ -686,35 +686,6 @@
   },
   {
     "lender": "BankSA",
-    "product": "Variable Rate Small Business Loan",
-    "type": "unsecured_term",
-    "rate": 9.73,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 20000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "BSAVariableRateSmallBusinessLoan",
-    "lastUpdated": "2026-11-13T23:50:17Z"
-  },
-  {
-    "lender": "BankSA",
     "product": "Commercial Unsecured Overdraft",
     "type": "line_of_credit",
     "rate": 10.31,
@@ -770,62 +741,6 @@
     "lastUpdated": "2026-11-13T23:50:17Z"
   },
   {
-    "lender": "BankWAW",
-    "product": "Business Loan Residential Secured P&I Variable",
-    "type": "secured_term",
-    "rate": 8.04,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "L46_1",
-    "lastUpdated": "2026-11-17T10:10:23.000+11:00"
-  },
-  {
-    "lender": "BankWAW",
-    "product": "Business Loan Commercial Secured P&I Variable",
-    "type": "secured_term",
-    "rate": 8.84,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "L48_1",
-    "lastUpdated": "2026-11-17T10:12:54.000+11:00"
-  },
-  {
     "lender": "bcu",
     "product": "All-In-One",
     "type": "overdraft",
@@ -851,7 +766,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "166",
-    "lastUpdated": "2026-12-30T22:00:40.1060235Z"
+    "lastUpdated": "2026-12-31T20:00:39.9763261Z"
   },
   {
     "lender": "bcu",
@@ -879,7 +794,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "168",
-    "lastUpdated": "2026-12-30T22:00:40.1060235Z"
+    "lastUpdated": "2026-12-31T20:00:39.9763261Z"
   },
   {
     "lender": "Beyond Bank Australia",
@@ -937,7 +852,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "45",
-    "lastUpdated": "2026-12-30T22:00:31.0654141Z"
+    "lastUpdated": "2026-12-31T20:00:31.4254085Z"
   },
   {
     "lender": "Beyond Bank Australia",
@@ -1281,7 +1196,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "23",
-    "lastUpdated": "2026-12-30T22:00:17.0127113Z"
+    "lastUpdated": "2026-12-31T20:00:18.9322506Z"
   },
   {
     "lender": "Broken Hill Bank",
@@ -1765,7 +1680,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "d7c55e295f504692a54360f0d2092c25",
-    "lastUpdated": "2026-12-29T01:15:03.000Z"
+    "lastUpdated": "2027-01-01T01:15:04.000Z"
   },
   {
     "lender": "CommBank",
@@ -1794,7 +1709,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "d7c55e295f504692a54360f0d2092c23",
-    "lastUpdated": "2026-12-31T02:15:34.000Z"
+    "lastUpdated": "2027-01-01T07:01:04.000Z"
   },
   {
     "lender": "CommBank",
@@ -1823,7 +1738,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "5af96243b945460cb98a373de7688008",
-    "lastUpdated": "2026-12-31T02:15:33.000Z"
+    "lastUpdated": "2027-01-01T02:15:34.000Z"
   },
   {
     "lender": "CommBank",
@@ -1852,7 +1767,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "a443a21d7a7a4a339e850a3c1ead0c12",
-    "lastUpdated": "2026-12-31T02:15:33.000Z"
+    "lastUpdated": "2027-01-01T02:15:34.000Z"
   },
   {
     "lender": "CommBank",
@@ -1936,7 +1851,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "38bca0f2a8c54e828ca954325c0aea17",
-    "lastUpdated": "2026-12-31T08:00:24.000Z"
+    "lastUpdated": "2027-01-01T02:15:42.000Z"
   },
   {
     "lender": "Community First Credit Union",
@@ -3625,7 +3540,7 @@
     "feeFlat": 0,
     "feePct": 0,
     "feeMo": 0,
-    "min": 1,
+    "min": 20000,
     "max": 3,
     "maxTerm": 360,
     "sec": [
@@ -4012,6 +3927,35 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "AMP_EQUITY_FLEX_HL",
+    "lastUpdated": "2026-12-01T00:00:00.000Z"
+  },
+  {
+    "lender": "Lending and bank accounts, both associated with BSB number 939 200",
+    "product": "AMP Superedge Loan",
+    "type": "unsecured_term",
+    "rate": 7.29,
+    "feeFlat": 0,
+    "feePct": 0,
+    "feeMo": 0,
+    "min": 200000,
+    "max": 5000000,
+    "maxTerm": 360,
+    "sec": [
+      "none",
+      "residential",
+      "commercial",
+      "business_assets"
+    ],
+    "trade": 0,
+    "turn": 0,
+    "fund": 7,
+    "io": false,
+    "feat": [
+      "CDR-sourced product data"
+    ],
+    "source": "CDR",
+    "category": "BUSINESS_LOANS",
+    "productId": "AMP_SMSF_HL",
     "lastUpdated": "2026-12-01T00:00:00.000Z"
   },
   {
@@ -4555,515 +4499,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "158",
-    "lastUpdated": "2026-12-30T22:00:23.3913052Z"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "Commercial Vehicle Fixed Loan",
-    "type": "unsecured_term",
-    "rate": 6.49,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "Commercial_Vehicle_Fixed",
-    "lastUpdated": "2026-12-03T09:57:28.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "Go Sixty Plus LOC",
-    "type": "overdraft",
-    "rate": 6.99,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "Go_Sixty_Plus_LOC",
-    "lastUpdated": "2026-04-27T11:18:34.000+09:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "1yr fixed Secured Commercial Term Loan",
-    "type": "secured_term",
-    "rate": 7.24,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "SEC_COM_TERM_LOAN_1YR_FXD",
-    "lastUpdated": "2026-12-04T12:52:54.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "2yr fixed Secured Commercial Term Loan",
-    "type": "secured_term",
-    "rate": 7.34,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "SEC_COM_TERM_LOAN_2YR_FXD",
-    "lastUpdated": "2026-12-04T12:52:54.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "3yr fixed Secured Commercial Term Loan",
-    "type": "secured_term",
-    "rate": 7.34,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "SEC_COM_TERM_LOAN_3YR_FXD",
-    "lastUpdated": "2026-12-04T12:52:54.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "4yr fixed Secured Commercial Term Loan",
-    "type": "secured_term",
-    "rate": 7.54,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "SEC_COM_TERM_LOAN_4YR_FXD",
-    "lastUpdated": "2026-12-04T12:52:54.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "5yr fixed Secured Commercial Term Loan",
-    "type": "secured_term",
-    "rate": 7.54,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "SEC_COM_TERM_LOAN_5YR_FXD",
-    "lastUpdated": "2026-12-04T12:52:54.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "Commercial Vehicle Variable Loan",
-    "type": "unsecured_term",
-    "rate": 7.63,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "Commercial_Vehicle_Variable_loan",
-    "lastUpdated": "2026-12-03T10:23:06.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "Secured Residential Term Loan",
-    "type": "secured_term",
-    "rate": 7.65,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "SEC_RES_TERM_LOAN",
-    "lastUpdated": "2026-12-03T10:21:52.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "Secured Commercial Term Loan",
-    "type": "secured_term",
-    "rate": 7.7,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "SEC_COM_TERM_LOAN",
-    "lastUpdated": "2026-12-03T10:21:52.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "Equity Plus Home Loan Line of Credit",
-    "type": "line_of_credit",
-    "rate": 7.74,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "Equity_Plus_Home_Loan",
-    "lastUpdated": "2026-11-13T12:55:44.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "Allegro Line of Credit",
-    "type": "line_of_credit",
-    "rate": 7.74,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "Allegro_Line_of_Credit",
-    "lastUpdated": "2026-11-13T12:44:51.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "Equity Plus Personal Line of Credit",
-    "type": "line_of_credit",
-    "rate": 7.74,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "Equity_Plus_Personal",
-    "lastUpdated": "2026-11-13T12:40:06.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "Secured Non-Property Term Loan Fixed",
-    "type": "secured_term",
-    "rate": 7.85,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "SEC_NON-PROP_TERM_LOAN_1-5YR_FXD",
-    "lastUpdated": "2026-12-04T13:13:47.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "Secured Non-Property Term Loan Variable",
-    "type": "secured_term",
-    "rate": 7.9,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "SEC_NON-PROP_TERM_LOAN",
-    "lastUpdated": "2026-12-03T10:21:52.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "Residential Development Loan",
-    "type": "unsecured_term",
-    "rate": 7.9,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "RES_DEV_LOAN_VARIABLE",
-    "lastUpdated": "2026-12-03T10:21:22.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "Commercial Development Loan",
-    "type": "unsecured_term",
-    "rate": 8.15,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 360,
-    "sec": [
-      "none",
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": false,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "BUSINESS_LOANS",
-    "productId": "COM_DEV_LOAN",
-    "lastUpdated": "2026-12-03T10:21:22.000+10:30"
-  },
-  {
-    "lender": "POLICE CREDIT UNION LIMITED",
-    "product": "Redi Access Overdraft Account",
-    "type": "overdraft",
-    "rate": 13.99,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "Redi_Access_Overdraft_Account",
-    "lastUpdated": "2025-11-21T15:10:52.000+10:30"
+    "lastUpdated": "2026-12-31T20:00:24.9415441Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -5092,7 +4528,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "79",
-    "lastUpdated": "2026-12-30T22:00:24.2517234Z"
+    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -5121,7 +4557,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "80",
-    "lastUpdated": "2026-12-30T22:00:24.2517234Z"
+    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -5150,7 +4586,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "77",
-    "lastUpdated": "2026-12-30T22:00:24.2517234Z"
+    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -5179,7 +4615,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "78",
-    "lastUpdated": "2026-12-30T22:00:24.2517234Z"
+    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -5207,7 +4643,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "44",
-    "lastUpdated": "2026-12-30T22:00:24.2517234Z"
+    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -5236,7 +4672,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "47",
-    "lastUpdated": "2026-12-30T22:00:24.2517234Z"
+    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -5264,7 +4700,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "48",
-    "lastUpdated": "2026-12-30T22:00:24.2517234Z"
+    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -5292,7 +4728,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "45",
-    "lastUpdated": "2026-12-30T22:00:24.2517234Z"
+    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -5320,7 +4756,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "36",
-    "lastUpdated": "2026-12-30T22:00:24.2517234Z"
+    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -5348,7 +4784,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "35",
-    "lastUpdated": "2026-12-30T22:00:24.2517234Z"
+    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
   },
   {
     "lender": "St.George Bank",
@@ -5380,62 +4816,6 @@
     "lastUpdated": "2026-11-13T23:50:17Z"
   },
   {
-    "lender": "St.George Bank",
-    "product": "Commercial Unsecured Overdraft",
-    "type": "line_of_credit",
-    "rate": 10.31,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "STGUnsecuredCommercialOverdraft",
-    "lastUpdated": "2026-11-13T23:50:17Z"
-  },
-  {
-    "lender": "St.George Bank",
-    "product": "Commercial Overdraft",
-    "type": "overdraft",
-    "rate": 10.31,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "STGCommercialOverdraft",
-    "lastUpdated": "2026-11-13T23:50:17Z"
-  },
-  {
     "lender": "Summerland Bank",
     "product": "Business Loan",
     "type": "unsecured_term",
@@ -5462,7 +4842,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "64",
-    "lastUpdated": "2026-12-30T22:00:40.8726442Z"
+    "lastUpdated": "2026-12-31T20:00:42.0975042Z"
   },
   {
     "lender": "Summerland Bank",
@@ -5490,7 +4870,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "63",
-    "lastUpdated": "2026-12-30T22:00:40.8726442Z"
+    "lastUpdated": "2026-12-31T20:00:42.0975042Z"
   },
   {
     "lender": "Summerland Bank",
@@ -5518,7 +4898,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "84",
-    "lastUpdated": "2026-12-30T22:00:40.8726442Z"
+    "lastUpdated": "2026-12-31T20:00:42.0975042Z"
   },
   {
     "lender": "THE CAPRICORNIAN",
@@ -5693,34 +5073,6 @@
   },
   {
     "lender": "Westpac",
-    "product": "Business Overdraft",
-    "type": "overdraft",
-    "rate": 8.61,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 5000000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "BusinessOverdraft",
-    "lastUpdated": "2026-11-13T02:47:07Z"
-  },
-  {
-    "lender": "Westpac",
     "product": "Unsecured Business Loan",
     "type": "unsecured_term",
     "rate": 13.98,
@@ -5747,33 +5099,5 @@
     "category": "BUSINESS_LOANS",
     "productId": "UnsecuredBusinessLoan",
     "lastUpdated": "2026-12-03T05:40:00Z"
-  },
-  {
-    "lender": "Westpac",
-    "product": "Unsecured Business Overdraft",
-    "type": "overdraft",
-    "rate": 14.21,
-    "feeFlat": 0,
-    "feePct": 0,
-    "feeMo": 0,
-    "min": 5000,
-    "max": 250000,
-    "maxTerm": 120,
-    "sec": [
-      "residential",
-      "commercial",
-      "business_assets"
-    ],
-    "trade": 0,
-    "turn": 0,
-    "fund": 7,
-    "io": true,
-    "feat": [
-      "CDR-sourced product data"
-    ],
-    "source": "CDR",
-    "category": "OVERDRAFTS",
-    "productId": "UnsecuredBusinessOverdraft",
-    "lastUpdated": "2026-11-13T02:47:07Z"
   }
 ]
