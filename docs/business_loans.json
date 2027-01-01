@@ -686,6 +686,35 @@
   },
   {
     "lender": "BankSA",
+    "product": "Variable Rate Small Business Loan",
+    "type": "unsecured_term",
+    "rate": 9.73,
+    "feeFlat": 0,
+    "feePct": 0,
+    "feeMo": 0,
+    "min": 20000,
+    "max": 5000000,
+    "maxTerm": 360,
+    "sec": [
+      "none",
+      "residential",
+      "commercial",
+      "business_assets"
+    ],
+    "trade": 0,
+    "turn": 0,
+    "fund": 7,
+    "io": false,
+    "feat": [
+      "CDR-sourced product data"
+    ],
+    "source": "CDR",
+    "category": "BUSINESS_LOANS",
+    "productId": "BSAVariableRateSmallBusinessLoan",
+    "lastUpdated": "2026-11-13T23:50:17Z"
+  },
+  {
+    "lender": "BankSA",
     "product": "Commercial Unsecured Overdraft",
     "type": "line_of_credit",
     "rate": 10.31,
@@ -766,7 +795,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "166",
-    "lastUpdated": "2026-12-31T20:00:39.9763261Z"
+    "lastUpdated": "2027-01-01T20:00:42.8391533Z"
   },
   {
     "lender": "bcu",
@@ -794,7 +823,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "168",
-    "lastUpdated": "2026-12-31T20:00:39.9763261Z"
+    "lastUpdated": "2027-01-01T20:00:42.8391533Z"
   },
   {
     "lender": "Beyond Bank Australia",
@@ -852,7 +881,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "45",
-    "lastUpdated": "2026-12-31T20:00:31.4254085Z"
+    "lastUpdated": "2027-01-01T20:00:31.6406211Z"
   },
   {
     "lender": "Beyond Bank Australia",
@@ -1196,7 +1225,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "23",
-    "lastUpdated": "2026-12-31T20:00:18.9322506Z"
+    "lastUpdated": "2027-01-01T20:00:18.0212060Z"
   },
   {
     "lender": "Broken Hill Bank",
@@ -1709,7 +1738,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "d7c55e295f504692a54360f0d2092c23",
-    "lastUpdated": "2027-01-01T07:01:04.000Z"
+    "lastUpdated": "2027-01-02T08:01:02.000Z"
   },
   {
     "lender": "CommBank",
@@ -1738,7 +1767,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "5af96243b945460cb98a373de7688008",
-    "lastUpdated": "2027-01-01T02:15:34.000Z"
+    "lastUpdated": "2027-01-02T02:15:34.000Z"
   },
   {
     "lender": "CommBank",
@@ -1767,7 +1796,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "a443a21d7a7a4a339e850a3c1ead0c12",
-    "lastUpdated": "2027-01-01T02:15:34.000Z"
+    "lastUpdated": "2027-01-02T02:15:34.000Z"
   },
   {
     "lender": "CommBank",
@@ -1851,7 +1880,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "38bca0f2a8c54e828ca954325c0aea17",
-    "lastUpdated": "2027-01-01T02:15:42.000Z"
+    "lastUpdated": "2027-01-02T02:15:42.000Z"
   },
   {
     "lender": "Community First Credit Union",
@@ -4499,7 +4528,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "158",
-    "lastUpdated": "2026-12-31T20:00:24.9415441Z"
+    "lastUpdated": "2027-01-01T20:00:23.2660454Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -4528,7 +4557,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "79",
-    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
+    "lastUpdated": "2027-01-01T20:00:24.5367739Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -4557,7 +4586,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "80",
-    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
+    "lastUpdated": "2027-01-01T20:00:24.5367739Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -4586,7 +4615,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "77",
-    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
+    "lastUpdated": "2027-01-01T20:00:24.5367739Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -4615,7 +4644,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "78",
-    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
+    "lastUpdated": "2027-01-01T20:00:24.5367739Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -4643,7 +4672,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "44",
-    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
+    "lastUpdated": "2027-01-01T20:00:24.5367739Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -4672,7 +4701,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "47",
-    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
+    "lastUpdated": "2027-01-01T20:00:24.5367739Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -4700,7 +4729,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "48",
-    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
+    "lastUpdated": "2027-01-01T20:00:24.5367739Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -4728,7 +4757,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "45",
-    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
+    "lastUpdated": "2027-01-01T20:00:24.5367739Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -4756,7 +4785,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "36",
-    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
+    "lastUpdated": "2027-01-01T20:00:24.5367739Z"
   },
   {
     "lender": "Queensland Country Bank",
@@ -4784,7 +4813,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "35",
-    "lastUpdated": "2026-12-31T20:00:24.5884857Z"
+    "lastUpdated": "2027-01-01T20:00:24.5367739Z"
   },
   {
     "lender": "St.George Bank",
@@ -4816,6 +4845,62 @@
     "lastUpdated": "2026-11-13T23:50:17Z"
   },
   {
+    "lender": "St.George Bank",
+    "product": "Commercial Unsecured Overdraft",
+    "type": "line_of_credit",
+    "rate": 10.31,
+    "feeFlat": 0,
+    "feePct": 0,
+    "feeMo": 0,
+    "min": 5000,
+    "max": 5000000,
+    "maxTerm": 120,
+    "sec": [
+      "residential",
+      "commercial",
+      "business_assets"
+    ],
+    "trade": 0,
+    "turn": 0,
+    "fund": 7,
+    "io": true,
+    "feat": [
+      "CDR-sourced product data"
+    ],
+    "source": "CDR",
+    "category": "OVERDRAFTS",
+    "productId": "STGUnsecuredCommercialOverdraft",
+    "lastUpdated": "2026-11-13T23:50:17Z"
+  },
+  {
+    "lender": "St.George Bank",
+    "product": "Commercial Overdraft",
+    "type": "overdraft",
+    "rate": 10.31,
+    "feeFlat": 0,
+    "feePct": 0,
+    "feeMo": 0,
+    "min": 5000,
+    "max": 5000000,
+    "maxTerm": 120,
+    "sec": [
+      "residential",
+      "commercial",
+      "business_assets"
+    ],
+    "trade": 0,
+    "turn": 0,
+    "fund": 7,
+    "io": true,
+    "feat": [
+      "CDR-sourced product data"
+    ],
+    "source": "CDR",
+    "category": "OVERDRAFTS",
+    "productId": "STGCommercialOverdraft",
+    "lastUpdated": "2026-11-13T23:50:17Z"
+  },
+  {
     "lender": "Summerland Bank",
     "product": "Business Loan",
     "type": "unsecured_term",
@@ -4842,7 +4927,7 @@
     "source": "CDR",
     "category": "BUSINESS_LOANS",
     "productId": "64",
-    "lastUpdated": "2026-12-31T20:00:42.0975042Z"
+    "lastUpdated": "2027-01-01T20:00:41.2279686Z"
   },
   {
     "lender": "Summerland Bank",
@@ -4870,7 +4955,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "63",
-    "lastUpdated": "2026-12-31T20:00:42.0975042Z"
+    "lastUpdated": "2027-01-01T20:00:41.2279686Z"
   },
   {
     "lender": "Summerland Bank",
@@ -4898,7 +4983,7 @@
     "source": "CDR",
     "category": "OVERDRAFTS",
     "productId": "84",
-    "lastUpdated": "2026-12-31T20:00:42.0975042Z"
+    "lastUpdated": "2027-01-01T20:00:41.2279686Z"
   },
   {
     "lender": "THE CAPRICORNIAN",
@@ -5073,6 +5158,34 @@
   },
   {
     "lender": "Westpac",
+    "product": "Business Overdraft",
+    "type": "overdraft",
+    "rate": 8.61,
+    "feeFlat": 0,
+    "feePct": 0,
+    "feeMo": 0,
+    "min": 5000,
+    "max": 5000000,
+    "maxTerm": 120,
+    "sec": [
+      "residential",
+      "commercial",
+      "business_assets"
+    ],
+    "trade": 0,
+    "turn": 0,
+    "fund": 7,
+    "io": true,
+    "feat": [
+      "CDR-sourced product data"
+    ],
+    "source": "CDR",
+    "category": "OVERDRAFTS",
+    "productId": "BusinessOverdraft",
+    "lastUpdated": "2026-11-13T02:47:07Z"
+  },
+  {
+    "lender": "Westpac",
     "product": "Unsecured Business Loan",
     "type": "unsecured_term",
     "rate": 13.98,
@@ -5099,5 +5212,33 @@
     "category": "BUSINESS_LOANS",
     "productId": "UnsecuredBusinessLoan",
     "lastUpdated": "2026-12-03T05:40:00Z"
+  },
+  {
+    "lender": "Westpac",
+    "product": "Unsecured Business Overdraft",
+    "type": "overdraft",
+    "rate": 14.21,
+    "feeFlat": 0,
+    "feePct": 0,
+    "feeMo": 0,
+    "min": 5000,
+    "max": 250000,
+    "maxTerm": 120,
+    "sec": [
+      "residential",
+      "commercial",
+      "business_assets"
+    ],
+    "trade": 0,
+    "turn": 0,
+    "fund": 7,
+    "io": true,
+    "feat": [
+      "CDR-sourced product data"
+    ],
+    "source": "CDR",
+    "category": "OVERDRAFTS",
+    "productId": "UnsecuredBusinessOverdraft",
+    "lastUpdated": "2026-11-13T02:47:07Z"
   }
 ]
